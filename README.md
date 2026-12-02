@@ -1,23 +1,56 @@
-# Hi there! I'm seyi (Aesio Chu) 👋 
-### Computer Science Student @ UPC | Backend Developer & Linux Enthusiast
+<div align="center">
 
-Especializado en construir sistemas robustos y escalables con Python. Mi enfoque se centra en el rendimiento, la concurrencia y las buenas prácticas de bases de datos.
+✠ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✠
 
-- 🛠️ **En qué estoy trabajando:** Finalizando una **API Backend con FastAPI** y un **Chatbot RAG** integrado con IA.
-- ⚙️ **Mi entorno:** Usuario de **Arch Linux** (vía WSL2) enfocado en la eficiencia de la terminal.
-- 📐 **Estándar de código:** Devoto del código limpio y la consistencia (Indentación de 2 espacios).
-- 🧠 **Aprendiendo:** Optimizando transacciones asíncronas con SQLAlchemy y arquitecturas distribuidas.
+# Humberto Chumbiauca · Sey
 
----
+**Soporte TI · QA · camino a DevSecOps**
 
-### 🚀 Stack Tecnológico
+Ciencias de la Computación en la UPC · Lima, Perú · disponibilidad inmediata
 
-**Backend & DBs:**
-- ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis)
+[LinkedIn](https://www.linkedin.com/in/aesiochu) · [Proyectos con demo](#-proyectos-con-demo)
 
-**Infraestructura & Herramientas:**
-- ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![ArchLinux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=arch-linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git)
+✠ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✠
 
----
+</div>
 
-📫 **Cómo contactarme:** [LinkedIn](https://www.linkedin.com/in/humberto-aesio-chumbiauca-camac-888474236/)
+### † Quién soy
+
+Estudiante de Ciencias de la Computación en la UPC, primer puesto del orden de mérito en el ciclo 2026-1 entre 513 estudiantes. Vengo del soporte: en **HITSS Perú** registré y di seguimiento a **50 a 60 incidencias diarias** de una contratista de 6 técnicos de campo, en instalaciones de internet FTTH y HFC para Claro, hasta su cierre.
+
+Uso Linux todos los días, opero mis propios servidores y construyo con la misma disciplina que pide una mesa de ayuda: reproducir, registrar, resolver y verificar.
+
+### † Kairo · mi proyecto principal
+
+Plataforma de visitas técnicas, cotización en sitio y panel de control, en producción para una empresa de seguridad electrónica. El repositorio es privado; muestro el código a pedido.
+
+| | |
+|---|---|
+| **Stack** | Node.js con TypeScript, Fastify, SQLite, pnpm workspaces, Docker |
+| **Calidad** | 136 commits, 34 archivos de test que corren en cada integración |
+| **Entrega** | GitHub Actions → imagen en GHCR por digest → escaneo con **Trivy** → firma con **cosign** → despliegue por SSH a un usuario restringido → verificación de salud y **rollback** automático |
+| **Funciones** | Visitas con diagnóstico, cotizaciones por WhatsApp, agenda, cobros, garantía, trabajo sin señal, roles de dueño y técnico, respaldos cifrados |
+
+### † Proyectos con demo
+
+| Proyecto | Qué es | Stack | Demo |
+|---|---|---|---|
+| **DocuSense** · [web](https://github.com/seyi-gh/Docusense-web) · [API](https://github.com/seyi-gh/Docusense-API) | Chat con tus PDF, con respuestas en streaming | Next.js, FastAPI, PostgreSQL, SSE, JWT | [abrir](https://docusense-web.vercel.app) |
+| **LoanFlow** · [web](https://github.com/seyi-gh/LoanFlow-Frontend) · [API](https://github.com/seyi-gh/LoanFlow-API) | Gestión de préstamos con paneles por rol y scoring automático | Next.js, Spring Boot, Spring Security, PostgreSQL | [abrir](https://loan-flow-frontend.vercel.app) |
+| **PulseBoard** · [web](https://github.com/seyi-gh/PulseBoard) · [API](https://github.com/seyi-gh/PulseBoard-API) | Dashboard de analítica e-commerce en tiempo real | React, Vite, Recharts, Node.js, WebSocket | [abrir](https://pulse-board-pi.vercel.app) |
+| **Camino mínimo** · [repo](https://github.com/seyi-gh/camino-minimo) | Dijkstra paso a paso sobre un grafo ponderado, curso MA475 | TypeScript | [abrir](https://camino-minimo.vercel.app) |
+
+### † Herramientas
+
+| Área | Manejo |
+|---|---|
+| Soporte | Windows 10/11, Microsoft Office, tickets e incidencias, TCP/IP, DNS, DHCP, redes LAN y Wi-Fi |
+| Sistemas | Linux (Arch), SSH, systemd, Docker, VMware e Hyper-V |
+| QA y entrega | Postman, Jira, Git, GitHub Actions, Trivy, cosign |
+| Código | TypeScript, Python, C++, SQL |
+
+<div align="center">
+
+☾ Busco mi próximo puesto en soporte TI, QA o infraestructura. Escríbeme por [LinkedIn](https://www.linkedin.com/in/aesiochu).
+
+</div>
